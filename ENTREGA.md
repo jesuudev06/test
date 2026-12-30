@@ -4,11 +4,11 @@
 
 <!-- ¿Qué está pasando? Sustenta con datos del contexto y del código. -->
 
-## 2. Veredicto PR #101
+## 2. Veredicto PR #1 — Arquitectura orientada a eventos (Kafka + CQRS + Redis + Kubernetes)
 
 <!-- ¿Aprobarías, pedirías cambios o rechazarías? Hallazgos con impacto y severidad. -->
 
-## 3. Veredicto PR #102
+## 3. Veredicto PR #2 — Optimización del job (lotes de 500 y envío en paralelo)
 
 <!-- ¿Aprobarías, pedirías cambios o rechazarías? Hallazgos con impacto y severidad. -->
 

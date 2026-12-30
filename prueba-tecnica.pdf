@@ -10,19 +10,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 4671 >>
+<< /Length 4706 >>
 stream
 BT
 0 0 0 rg
 /bold 19 Tf
 1 0 0 1 56.00 784.00 Tm
-(Prueba técnica - Torre de Notificaciones) Tj
+(Prueba tÃ©cnica â¬" Torre de Notificaciones) Tj
 ET
 BT
 0.35 0.35 0.35 rg
 /regular 10.5 Tf
 1 0 0 1 56.00 756.00 Tm
-(Cargo: Ingeniero\(a\) Senior .NET · Empresa: Interrapidísimo) Tj
+(Cargo: Ingeniero\(a\) Senior .NET Â· Empresa: InterrapidÃ­simo) Tj
 ET
 BT
 0 0 0 rg
@@ -64,7 +64,7 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 614.60 Tm
-(  los envía a la API de Meta \(simulada en el proyecto; no se envían mensajes reales\).) Tj
+(  los envÃ­a a la API de Meta \(simulada en el proyecto; no se envÃ­an mensajes reales\).) Tj
 ET
 BT
 0 0 0 rg
@@ -76,31 +76,31 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 581.00 Tm
-(El equipo que construyó el sistema ya no está. Los clientes reportan demoras y mensajes) Tj
+(El equipo que construyÃ³ el sistema ya no estÃ¡. Los clientes reportan demoras y mensajes) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 566.50 Tm
-(duplicados, y Operación nos pidió revisar el sistema. Dada la urgencia por cumplir el) Tj
+(duplicados, y OperaciÃ³n nos pidiÃ³ revisar el sistema. Dada la urgencia por cumplir el) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 552.00 Tm
-(acuerdo de servicio \(SLA\) pactado con los clientes, se solicitó apoyo a dos desarrolladores) Tj
+(acuerdo de servicio \(SLA\) pactado con los clientes, se solicitÃ³ apoyo a dos desarrolladores) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 537.50 Tm
-(internos de la compañía, quienes dejaron sus propuestas de implementación en dos Pull) Tj
+(internos de la compaÃ±Ã­a, quienes dejaron sus propuestas de implementaciÃ³n en dos Pull) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 523.00 Tm
-(Requests abiertos \(#101 y #102\).) Tj
+(Requests abiertos \(#1 y #2\).) Tj
 ET
 BT
 0 0 0 rg
@@ -112,37 +112,37 @@ BT
 0 0 0 rg
 /bold 12.5 Tf
 1 0 0 1 56.00 470.00 Tm
-(2. Qué hay en el repositorio) Tj
+(2. QuÃ© hay en el repositorio) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 450.00 Tm
-(- README.md: descripción del proyecto, estructura y cómo ejecutarlo.) Tj
+(- README.md: descripciÃ³n del proyecto, estructura y cÃ³mo ejecutarlo.) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 433.20 Tm
-(- src/: código .NET 8 \(API, worker, librería compartida y pruebas\).) Tj
+(- src/: cÃ³digo .NET 8 \(API, worker, librerÃ­a compartida y pruebas\).) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 416.40 Tm
-(- contexto/: métricas de operación, acuerdo de servicio, contrato del proveedor,) Tj
+(- contexto/: mÃ©tricas de operaciÃ³n, acuerdo de servicio, contrato del proveedor,) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 402.60 Tm
-(  reportes de soporte, bitácora y un memo interno.) Tj
+(  reportes de soporte, bitÃ¡cora y un memo interno.) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 385.80 Tm
-(- Pull Requests #101 y #102: propuestas de dos desarrolladores internos \(pestaña "Pull) Tj
+(- Pull Requests #1 y #2: propuestas de dos desarrolladores internos \(pestaÃ±a "Pull) Tj
 ET
 BT
 0 0 0 rg
@@ -154,31 +154,31 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 355.20 Tm
-(- ENTREGA.md: plantilla que debes completar y dejar en la raíz de tu repositorio.) Tj
+(- ENTREGA.md: plantilla que debes completar y dejar en la raÃ­z de tu repositorio.) Tj
 ET
 BT
 0 0 0 rg
 /bold 12.5 Tf
 1 0 0 1 56.00 326.40 Tm
-(3. Qué debes hacer) Tj
+(3. QuÃ© debes hacer) Tj
 ET
 BT
 0 0 0 rg
 /bold 10.5 Tf
 1 0 0 1 56.00 299.40 Tm
-(3.1. Diagnóstico \(en ENTREGA.md\)) Tj
+(3.1. DiagnÃ³stico \(en ENTREGA.md\)) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 283.40 Tm
-(¿Qué está pasando? Sustenta con datos del contexto y del código \(números, consultas,) Tj
+(Â¿QuÃ© estÃ¡ pasando? Sustenta con datos del contexto y del cÃ³digo \(nÃºmeros, consultas,) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 268.90 Tm
-(comportamiento del worker\). ¿Cuál es la causa raíz?) Tj
+(comportamiento del worker\). Â¿CuÃ¡l es la causa raÃ­z?) Tj
 ET
 BT
 0 0 0 rg
@@ -190,19 +190,19 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 225.40 Tm
-(Para cada uno \(#101 y #102\), indica si lo aprobarías, pedirías cambios o lo rechazarías, con) Tj
+(Para cada uno \(#1 y #2\), indica si lo aprobarÃ­as, pedirÃ­as cambios o lo rechazarÃ­as, con) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 210.90 Tm
-(hallazgos concretos \(impacto y severidad\): qué retomarías y qué descartarías.) Tj
+(hallazgos concretos \(impacto y severidad\): quÃ© retomarÃ­as y quÃ© descartarÃ­as.) Tj
 ET
 BT
 0 0 0 rg
 /bold 10.5 Tf
 1 0 0 1 56.00 183.40 Tm
-(3.3. Implementación \(en tu repositorio\)) Tj
+(3.3. ImplementaciÃ³n \(en tu repositorio\)) Tj
 ET
 BT
 0 0 0 rg
@@ -214,25 +214,25 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 152.90 Tm
-(que consideres prioritarios para resolver el problema. Puedes agregar migraciones, índices,) Tj
+(que consideres prioritarios para resolver el problema. Puedes agregar migraciones, Ã­ndices,) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 138.40 Tm
-(configuración, pruebas y lo que necesites. Ejecuta las pruebas del proyecto. Prioriza. Si) Tj
+(configuraciÃ³n, pruebas y lo que necesites. Ejecuta las pruebas del proyecto. Prioriza. Si) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 123.90 Tm
-(consideras que hay que rehacerlo por completo, susténtalo; ten en cuenta que la solución es) Tj
+(consideras que hay que rehacerlo por completo, sustÃ©ntalo; ten en cuenta que la soluciÃ³n) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 109.40 Tm
-(urgente.) Tj
+(es urgente.) Tj
 ET
 BT
 0 0 0 rg
@@ -246,7 +246,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2465 >>
+<< /Length 2488 >>
 stream
 BT
 0 0 0 rg
@@ -258,19 +258,19 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 767.20 Tm
-(- Qué dejarías para después y por qué.) Tj
+(- QuÃ© dejarÃ­as para despuÃ©s y por quÃ©.) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 750.40 Tm
-(- Si utilizaste IA: cuéntanos muy brevemente cuál usaste y cómo fue tu forma de trabajar) Tj
+(- Si utilizaste IA: cuÃ©ntanos muy brevemente cuÃ¡l usaste y cÃ³mo fue tu forma de) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 736.60 Tm
-(  con la IA para resolver esta prueba técnica.) Tj
+(  trabajar con la IA para resolver esta prueba tÃ©cnica.) Tj
 ET
 BT
 0 0 0 rg
@@ -282,13 +282,13 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 687.80 Tm
-(- Ventana de 5 días calendario. Fecha límite: {fecha} 11:59 p.m. \(hora Colombia\).) Tj
+(- Ventana de 5 dÃ­as calendario. Fecha lÃ­mite: {fecha} 11:59 p.m. \(hora Colombia\).) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 671.00 Tm
-(- Sube tu solución a tu cuenta de Git como repositorio público \(puedes hacer fork del) Tj
+(- Sube tu soluciÃ³n a tu cuenta de Git como repositorio pÃºblico \(puedes hacer fork del) Tj
 ET
 BT
 0 0 0 rg
@@ -300,25 +300,25 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 643.40 Tm
-(  commits y ENTREGA.md en la raíz. No se aceptan archivos zip. Responde el correo con el) Tj
+(  commits y ENTREGA.md en la raÃ­z. No se aceptan archivos zip. Responde el correo con) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 629.60 Tm
-(  enlace.) Tj
+(  el enlace.) Tj
 ET
 BT
 0 0 0 rg
 /bold 12.5 Tf
 1 0 0 1 56.00 600.80 Tm
-(5. Después de la entrega) Tj
+(5. DespuÃ©s de la entrega) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 580.80 Tm
-(Videollamada de 30-45 minutos para sustentar tu diagnóstico, tu implementación y tus) Tj
+(Videollamada de 30-45 minutos para sustentar tu diagnÃ³stico, tu implementaciÃ³n y tus) Tj
 ET
 BT
 0 0 0 rg
@@ -336,7 +336,7 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 56.00 513.80 Tm
-(Si tienes dudas de alcance, responde el correo. Si algún detalle del proyecto no está) Tj
+(Si tienes dudas de alcance, responde el correo. Si algÃºn detalle del proyecto no estÃ¡) Tj
 ET
 BT
 0 0 0 rg
@@ -348,19 +348,19 @@ BT
 0 0 0 rg
 /bold 12.5 Tf
 1 0 0 1 56.00 466.80 Tm
-(7. Qué evaluamos) Tj
+(7. QuÃ© evaluamos) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 446.80 Tm
-(- Diagnóstico basado en evidencia.) Tj
+(- DiagnÃ³stico basado en evidencia.) Tj
 ET
 BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 430.00 Tm
-(- Priorización y proporcionalidad \(costo, tiempo, mantenibilidad\).) Tj
+(- PriorizaciÃ³n y proporcionalidad \(costo, tiempo, mantenibilidad\).) Tj
 ET
 BT
 0 0 0 rg
@@ -372,7 +372,7 @@ BT
 0 0 0 rg
 /regular 10.2 Tf
 1 0 0 1 70.00 396.40 Tm
-(- Calidad de la implementación y su verificación.) Tj
+(- Calidad de la implementaciÃ³n y su verificaciÃ³n.) Tj
 ET
 BT
 0 0 0 rg
@@ -389,7 +389,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 9 0 obj
-<< /Title (Prueba técnica - Torre de Notificaciones) /Producer (ia-scan P5) /CreationDate (D:20261230120000Z) >>
+<< /Title (Prueba tÃ©cnica - Torre de Notificaciones) /Producer (ia-scan P5) /CreationDate (D:20261230120000Z) >>
 endobj
 xref
 0 10
@@ -398,13 +398,13 @@ xref
 0000000064 00000 n 
 0000000127 00000 n 
 0000000263 00000 n 
-0000004986 00000 n 
-0000005122 00000 n 
-0000007639 00000 n 
-0000007736 00000 n 
-0000007838 00000 n 
+0000005021 00000 n 
+0000005157 00000 n 
+0000007697 00000 n 
+0000007794 00000 n 
+0000007896 00000 n 
 trailer
 << /Size 10 /Root 1 0 R /Info 9 0 R >>
 startxref
-7966
+8025
 %%EOF
