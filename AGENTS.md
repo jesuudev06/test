@@ -21,7 +21,7 @@
 | Proveedor simulado | `src/TorreNotificaciones.Core/Mensajeria/SimulatedMetaWhatsAppClient.cs` |
 | Pruebas | `src/TorreNotificaciones.Tests/` |
 | Contexto del negocio | `contexto/` |
-| Ejemplos de petición | `ejemplos/` |
+| Ejemplos de petición | `contexto/ejemplos/` |
 
 ## 1. Resumen del sistema
 
@@ -103,9 +103,9 @@ No hay interfaz gráfica en este repositorio: es solo el backend.
 │   ├── proveedor-meta.md
 │   ├── reporte-soporte.md
 │   ├── bitacora-operacion.md
-│   └── memo-arquitecto.md
-├── ejemplos/
-│   └── peticion-mensaje.json
+│   ├── memo-arquitecto.md
+│   └── ejemplos/
+│       └── peticion-mensaje.json
 └── src/
     ├── TorreNotificaciones.Core/        # biblioteca compartida
     │   ├── Datos/

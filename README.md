@@ -12,8 +12,7 @@ los encola en MySQL y un worker con Quartz.NET los envía a la API de Meta
 | `src/TorreNotificaciones.Api` | API mínima: `POST /api/mensajes`, `GET /api/mensajes/{id}`, `GET /health` |
 | `src/TorreNotificaciones.Worker` | Host del worker con Quartz.NET |
 | `src/TorreNotificaciones.Tests` | Pruebas unitarias (xUnit) |
-| `contexto/` | Información del proyecto y del negocio: métricas, acuerdo de servicio, proveedor, reportes de soporte, bitácora y un memo |
-| `ejemplos/` | Ejemplo de petición para crear un mensaje |
+| `contexto/` | Información del proyecto y del negocio: métricas, acuerdo de servicio, proveedor, reportes de soporte, bitácora, un memo y ejemplos de petición (`contexto/ejemplos/`) |
 | `ENTREGA.md` | Plantilla para documentar tu entrega |
 | `docker-compose.yml` | Servicios `db` (MySQL 8), `api` y `worker` |
 
@@ -33,7 +32,7 @@ docker compose up --build
   ejemplo.
 - API: `http://localhost:8080`
   - `GET /health`
-  - `POST /api/mensajes` con el cuerpo de `ejemplos/peticion-mensaje.json`
+  - `POST /api/mensajes` con el cuerpo de `contexto/ejemplos/peticion-mensaje.json`
   - `GET /api/mensajes/{id}`
 - Worker: corre en segundo plano; los logs se ven con
   `docker compose logs -f worker`. Se ejecuta cada 10 segundos contra el
@@ -46,7 +45,7 @@ Ejemplo:
 ```bash
 curl -X POST http://localhost:8080/api/mensajes \
   -H "Content-Type: application/json" \
-  -d @ejemplos/peticion-mensaje.json
+  -d @contexto/ejemplos/peticion-mensaje.json
 ```
 
 Para detener todo: `docker compose down`. Para borrar también los datos de la
