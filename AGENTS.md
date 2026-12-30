@@ -1,7 +1,6 @@
 # Contexto del proyecto para asistentes de IA
 
-> **Proyecto:** Torre de Notificaciones · **Última revisión:** 2025-08-14
-> **Mantenido por:** equipo de Torre de Notificaciones (4 personas) · **Próxima revisión:** 2025-11
+> **Proyecto:** Torre de Notificaciones · **Mantenido por:** equipo de Torre de Notificaciones (4 personas)
 >
 > Este documento resume el estado, la arquitectura, las convenciones y las
 > decisiones del proyecto. Está pensado para que un asistente de IA pueda
@@ -230,7 +229,7 @@ hacen llamadas reales ni se requieren credenciales):
 
 Condiciones del proveedor:
 
-- **Límite de velocidad:** el anexo comercial vigente desde 2024 fija
+- **Límite de velocidad:** el anexo comercial del proveedor fija
   **1 mensaje por segundo por número de teléfono**. Por eso el job envía de a
   uno y no se recomienda paralelizar envíos sobre el mismo número. Si se
   necesita más capacidad, se solicita un número adicional.
@@ -243,12 +242,12 @@ Condiciones del proveedor:
 
 ## 8. Capacidad y dimensionamiento
 
-Revisión de capacidad de agosto de 2025:
+Revisión de capacidad:
 
 - Tráfico observado: **~8.000 mensajes por día** (≈ 0,1 msg/s en promedio).
 - Picos suaves de 1–2 msg/s entre 8:00 y 9:00 a.m. y entre 6:00 y 7:00 p.m.
 - El job toma 50 mensajes cada 10 s (capacidad teórica muy superior a la
-  demanda de agosto). No se requiere concurrencia ni infraestructura extra.
+  demanda observada). No se requiere concurrencia ni infraestructura extra.
 - Si el tráfico crece de forma sostenida, el primer paso es revisar el plan
   con Arquitectura y solicitar un segundo número de WhatsApp.
 
@@ -271,10 +270,9 @@ dotnet ef migrations list --project src/TorreNotificaciones.Core
   procesos no inicialicen al mismo tiempo.
 - Si `ColaMensajes` está vacía, siembra 50.000 filas de ejemplo: 45.000
   `Enviado`, 2.500 `Error` y 2.500 `Pendiente`.
-- **Índices:** en la revisión de agosto de 2025 se evaluó agregar índices
-  adicionales sobre `ColaMensajes` y se decidió no hacerlo; con el volumen de
-  entonces (~40.000 filas) el costo de escritura no se justificaba. La tabla
-  solo tiene la clave primaria por `Id`.
+- **Índices:** se evaluó agregar índices adicionales sobre `ColaMensajes` y se
+  decidió no hacerlo; con el volumen evaluado (~40.000 filas) el costo de
+  escritura no se justificaba. La tabla solo tiene la clave primaria por `Id`.
 - Cualquier índice nuevo debe ir por migración de EF Core; no se modifican
   tablas a mano.
 
@@ -387,7 +385,7 @@ docker compose up --build
 - **Sin reintentos automáticos:** si Meta falla, el mensaje queda en `Error` y
   no se vuelve a intentar.
 - **Sin idempotencia en el POST:** cada solicitud crea un mensaje nuevo. Los
-  reportes de duplicados de 2024 se cerraron como reintentos manuales del
+  reportes de duplicados anteriores se cerraron como reintentos manuales del
   cliente, no como un bug de la Torre.
 - **Tamaño de lote e intervalo fijos en código:** `TamanoLote = 50` y 10 s.
 - **Una sola instancia del worker:** no hay coordinación entre instancias.
@@ -397,12 +395,13 @@ docker compose up --build
 
 ## 17. Roadmap
 
-- **Q4-2025:** migración a una arquitectura orientada a eventos con Kafka,
-  aprobada por Arquitectura. Por eso no se recomienda invertir tiempo en
-  optimizar el job actual: los cambios grandes irían en ese frente.
-- **Q1-2026:** idempotencia extremo a extremo y política de reintentos.
-- **Q2-2026:** tablero de métricas en Grafana y alertas.
-- **Q3-2026:** soporte de plantillas de WhatsApp y ventana de 24 horas.
+- **Migración a arquitectura de eventos:** con Kafka, aprobada por
+  Arquitectura. Por eso no se recomienda invertir tiempo en optimizar el job
+  actual: los cambios grandes irían en ese frente.
+- **Idempotencia y reintentos:** idempotencia extremo a extremo y política de
+  reintentos.
+- **Observabilidad:** tablero de métricas en Grafana y alertas.
+- **Plantillas de WhatsApp:** soporte de plantillas y ventana de 24 horas.
 
 ## 18. Glosario
 
@@ -411,7 +410,7 @@ docker compose up --build
 | Guía | Documento de envío de Interrapidísimo |
 | Mensaje | Fila en `ColaMensajes` que se quiere enviar por WhatsApp |
 | Cola | Tabla `ColaMensajes` con los mensajes en estado `Pendiente` |
-| Lote | Conjunto de mensajes que toma una corrida del job (50 en la revisión de agosto) |
+| Lote | Conjunto de mensajes que toma una corrida del job (hoy, 50) |
 | Proveedor | Meta WhatsApp Cloud API; en este repo, su simulador |
 | Pico | Franja de mayor tráfico del día |
 | SLA | Acuerdo de nivel de servicio con el cliente (`contexto/acuerdo-servicio.md`) |
