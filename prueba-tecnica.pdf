@@ -1,0 +1,410 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 4671 >>
+stream
+BT
+0 0 0 rg
+/bold 19 Tf
+1 0 0 1 56.00 784.00 Tm
+(Prueba técnica - Torre de Notificaciones) Tj
+ET
+BT
+0.35 0.35 0.35 rg
+/regular 10.5 Tf
+1 0 0 1 56.00 756.00 Tm
+(Cargo: Ingeniero\(a\) Senior .NET · Empresa: Interrapidísimo) Tj
+ET
+BT
+0 0 0 rg
+/bold 12.5 Tf
+1 0 0 1 56.00 714.00 Tm
+(1. El caso) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 694.00 Tm
+("Torre de Notificaciones" es un servicio que expone un endpoint para enviar mensajes de) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 679.50 Tm
+(WhatsApp y los procesa en segundo plano:) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 659.00 Tm
+(- Una API .NET recibe los mensajes y los guarda en una tabla de cola \(ColaMensajes,) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 645.20 Tm
+(  MySQL\).) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 628.40 Tm
+(- Un worker con Quartz.NET se ejecuta cada cierto tiempo, toma los mensajes pendientes y) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 614.60 Tm
+(  los envía a la API de Meta \(simulada en el proyecto; no se envían mensajes reales\).) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 597.80 Tm
+(- Todo se ejecuta con Docker Compose \(api, worker, db\).) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 581.00 Tm
+(El equipo que construyó el sistema ya no está. Los clientes reportan demoras y mensajes) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 566.50 Tm
+(duplicados, y Operación nos pidió revisar el sistema. Dada la urgencia por cumplir el) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 552.00 Tm
+(acuerdo de servicio \(SLA\) pactado con los clientes, se solicitó apoyo a dos desarrolladores) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 537.50 Tm
+(internos de la compañía, quienes dejaron sus propuestas de implementación en dos Pull) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 523.00 Tm
+(Requests abiertos \(#101 y #102\).) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 502.50 Tm
+(Puedes usar las herramientas de IA que prefieras.) Tj
+ET
+BT
+0 0 0 rg
+/bold 12.5 Tf
+1 0 0 1 56.00 470.00 Tm
+(2. Qué hay en el repositorio) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 450.00 Tm
+(- README.md: descripción del proyecto, estructura y cómo ejecutarlo.) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 433.20 Tm
+(- src/: código .NET 8 \(API, worker, librería compartida y pruebas\).) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 416.40 Tm
+(- contexto/: métricas de operación, acuerdo de servicio, contrato del proveedor,) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 402.60 Tm
+(  reportes de soporte, bitácora y un memo interno.) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 385.80 Tm
+(- Pull Requests #101 y #102: propuestas de dos desarrolladores internos \(pestaña "Pull) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 372.00 Tm
+(  requests" del repositorio\).) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 355.20 Tm
+(- ENTREGA.md: plantilla que debes completar y dejar en la raíz de tu repositorio.) Tj
+ET
+BT
+0 0 0 rg
+/bold 12.5 Tf
+1 0 0 1 56.00 326.40 Tm
+(3. Qué debes hacer) Tj
+ET
+BT
+0 0 0 rg
+/bold 10.5 Tf
+1 0 0 1 56.00 299.40 Tm
+(3.1. Diagnóstico \(en ENTREGA.md\)) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 283.40 Tm
+(¿Qué está pasando? Sustenta con datos del contexto y del código \(números, consultas,) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 268.90 Tm
+(comportamiento del worker\). ¿Cuál es la causa raíz?) Tj
+ET
+BT
+0 0 0 rg
+/bold 10.5 Tf
+1 0 0 1 56.00 241.40 Tm
+(3.2. Veredicto de los PRs \(en ENTREGA.md\)) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 225.40 Tm
+(Para cada uno \(#101 y #102\), indica si lo aprobarías, pedirías cambios o lo rechazarías, con) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 210.90 Tm
+(hallazgos concretos \(impacto y severidad\): qué retomarías y qué descartarías.) Tj
+ET
+BT
+0 0 0 rg
+/bold 10.5 Tf
+1 0 0 1 56.00 183.40 Tm
+(3.3. Implementación \(en tu repositorio\)) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 167.40 Tm
+(Clona el repositorio que te entregamos y, en una rama con tu nombre, implementa los ajustes) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 152.90 Tm
+(que consideres prioritarios para resolver el problema. Puedes agregar migraciones, índices,) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 138.40 Tm
+(configuración, pruebas y lo que necesites. Ejecuta las pruebas del proyecto. Prioriza. Si) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 123.90 Tm
+(consideras que hay que rehacerlo por completo, susténtalo; ten en cuenta que la solución es) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 109.40 Tm
+(urgente.) Tj
+ET
+BT
+0 0 0 rg
+/bold 10.5 Tf
+1 0 0 1 56.00 81.90 Tm
+(3.4. Cierre \(en ENTREGA.md\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2465 >>
+stream
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 784.00 Tm
+(- Tus supuestos, decisiones, pendientes y preguntas abiertas.) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 767.20 Tm
+(- Qué dejarías para después y por qué.) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 750.40 Tm
+(- Si utilizaste IA: cuéntanos muy brevemente cuál usaste y cómo fue tu forma de trabajar) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 736.60 Tm
+(  con la IA para resolver esta prueba técnica.) Tj
+ET
+BT
+0 0 0 rg
+/bold 12.5 Tf
+1 0 0 1 56.00 707.80 Tm
+(4. Tiempo y entrega) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 687.80 Tm
+(- Ventana de 5 días calendario. Fecha límite: {fecha} 11:59 p.m. \(hora Colombia\).) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 671.00 Tm
+(- Sube tu solución a tu cuenta de Git como repositorio público \(puedes hacer fork del) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 657.20 Tm
+(  repositorio de la prueba o crear uno nuevo\), en una rama con tu nombre, con tus) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 643.40 Tm
+(  commits y ENTREGA.md en la raíz. No se aceptan archivos zip. Responde el correo con el) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 629.60 Tm
+(  enlace.) Tj
+ET
+BT
+0 0 0 rg
+/bold 12.5 Tf
+1 0 0 1 56.00 600.80 Tm
+(5. Después de la entrega) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 580.80 Tm
+(Videollamada de 30-45 minutos para sustentar tu diagnóstico, tu implementación y tus) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 566.30 Tm
+(veredictos sobre los PRs.) Tj
+ET
+BT
+0 0 0 rg
+/bold 12.5 Tf
+1 0 0 1 56.00 533.80 Tm
+(6. Preguntas) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 513.80 Tm
+(Si tienes dudas de alcance, responde el correo. Si algún detalle del proyecto no está) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 56.00 499.30 Tm
+(definido, puedes asumirlo y documentarlo en ENTREGA.md.) Tj
+ET
+BT
+0 0 0 rg
+/bold 12.5 Tf
+1 0 0 1 56.00 466.80 Tm
+(7. Qué evaluamos) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 446.80 Tm
+(- Diagnóstico basado en evidencia.) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 430.00 Tm
+(- Priorización y proporcionalidad \(costo, tiempo, mantenibilidad\).) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 413.20 Tm
+(- Veredicto de los PRs.) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 396.40 Tm
+(- Calidad de la implementación y su verificación.) Tj
+ET
+BT
+0 0 0 rg
+/regular 10.2 Tf
+1 0 0 1 70.00 379.60 Tm
+(- Claridad al sustentar tus decisiones.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Title (Prueba técnica - Torre de Notificaciones) /Producer (ia-scan P5) /CreationDate (D:20261230120000Z) >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000263 00000 n 
+0000004986 00000 n 
+0000005122 00000 n 
+0000007639 00000 n 
+0000007736 00000 n 
+0000007838 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R /Info 9 0 R >>
+startxref
+7966
+%%EOF
