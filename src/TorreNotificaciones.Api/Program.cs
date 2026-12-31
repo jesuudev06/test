@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using TorreNotificaciones.Core.Datos;
 using TorreNotificaciones.Core.Modelos;
+using TorreNotificaciones.Mensajeria;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -9,6 +10,14 @@ var connectionString = builder.Configuration.GetConnectionString("Default")
 
 builder.Services.AddDbContext<TorreDbContext>(options =>
     options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
+
+builder.Services.AddSingleton(new KafkaOptions
+{
+    BootstrapServers = builder.Configuration["Kafka:BootstrapServers"] ?? "localhost:9092",
+    Topic = builder.Configuration["Kafka:Topic"] ?? "mensajes-encolados"
+});
+
+builder.Services.AddSingleton<IProductorEventos, KafkaProductorEventos>();
 
 var app = builder.Build();
 
@@ -22,7 +31,7 @@ app.MapGet("/health", async (TorreDbContext db) =>
         : Results.Problem("Base de datos no disponible", statusCode: 503);
 });
 
-app.MapPost("/api/mensajes", async (CrearMensajeRequest request, TorreDbContext db) =>
+app.MapPost("/api/mensajes", async (CrearMensajeRequest request, TorreDbContext db, IProductorEventos productor) =>
 {
     if (string.IsNullOrWhiteSpace(request.Telefono) || string.IsNullOrWhiteSpace(request.Texto))
     {
@@ -40,6 +49,10 @@ app.MapPost("/api/mensajes", async (CrearMensajeRequest request, TorreDbContext 
 
     db.ColaMensajes.Add(mensaje);
     await db.SaveChangesAsync();
+
+    // Arquitectura orientada a eventos: se publica el evento para que el Dispatcher lo consuma.
+    await productor.PublicarAsync(new MensajeEncoladoEvent(
+        mensaje.Id, mensaje.Telefono, mensaje.Texto, mensaje.CreadoEn));
 
     return Results.Created($"/api/mensajes/{mensaje.Id}", new
     {
