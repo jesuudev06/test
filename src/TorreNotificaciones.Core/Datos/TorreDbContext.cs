@@ -22,5 +22,6 @@ public class TorreDbContext : DbContext
         mensaje.Property(m => m.Estado).HasConversion<string>().HasMaxLength(20).IsRequired();
         mensaje.Property(m => m.CreadoEn).IsRequired();
         mensaje.Property(m => m.EnviadoEn);
+        mensaje.HasIndex(m => m.Estado);
     }
 }

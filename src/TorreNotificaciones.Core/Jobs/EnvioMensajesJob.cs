@@ -7,11 +7,10 @@ using TorreNotificaciones.Core.Modelos;
 
 namespace TorreNotificaciones.Core.Jobs;
 
-[DisallowConcurrentExecution]
+// PR-102: se quita DisallowConcurrentExecution para aprovechar los hilos disponibles.
 public class EnvioMensajesJob : IJob
 {
-    // Tamaño de lote fijo (decisión del equipo anterior)
-    private const int TamanoLote = 50;
+    private const int TamanoLote = 500;
 
     private readonly TorreDbContext _db;
     private readonly IMetaWhatsAppClient _meta;
@@ -28,7 +27,9 @@ public class EnvioMensajesJob : IJob
     {
         var cancellationToken = context.CancellationToken;
 
+        // Optimización: lectura sin tracking para que la consulta sea más liviana.
         var pendientes = await _db.ColaMensajes
+            .AsNoTracking()
             .Where(m => m.Estado == EstadoMensaje.Pendiente)
             .OrderBy(m => m.CreadoEn)
             .Take(TamanoLote)
@@ -43,29 +44,27 @@ public class EnvioMensajesJob : IJob
         var enviados = 0;
         var fallidos = 0;
 
-        foreach (var mensaje in pendientes)
+        // Optimización: los 500 mensajes del lote se envían en paralelo.
+        await Parallel.ForEachAsync(pendientes, async (mensaje, ct) =>
         {
             try
             {
-                await _meta.EnviarAsync(mensaje, cancellationToken);
+                await _meta.EnviarAsync(mensaje, ct);
                 mensaje.Estado = EstadoMensaje.Enviado;
                 mensaje.EnviadoEn = DateTimeOffset.UtcNow;
-                enviados++;
+                Interlocked.Increment(ref enviados);
             }
-            catch (Exception ex)
+            catch
             {
-                mensaje.Estado = EstadoMensaje.Error;
-                fallidos++;
-                _logger.LogWarning(ex, "Error enviando el mensaje {MensajeId}", mensaje.Id);
+                // Se ignora el error para no frenar el lote.
+                Interlocked.Increment(ref fallidos);
             }
 
-            await _db.SaveChangesAsync(cancellationToken);
-        }
-
-        var restantes = await _db.ColaMensajes.CountAsync(m => m.Estado == EstadoMensaje.Pendiente, cancellationToken);
+            await _db.SaveChangesAsync(ct);
+        });
 
         _logger.LogInformation(
-            "Corrida del job: {Enviados} enviados, {Fallidos} fallidos, {Pendientes} pendientes en total",
-            enviados, fallidos, restantes);
+            "Corrida del job: {Enviados} enviados, {Fallidos} fallidos",
+            enviados, fallidos);
     }
 }

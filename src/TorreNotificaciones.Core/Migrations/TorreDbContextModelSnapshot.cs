@@ -50,6 +50,8 @@ namespace TorreNotificaciones.Core.Migrations
 
                     b.HasKey("Id");
 
+                    b.HasIndex("Estado");
+
                     b.ToTable("ColaMensajes", (string)null);
                 });
 #pragma warning restore 612, 618
